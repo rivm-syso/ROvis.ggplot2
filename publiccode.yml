@@ -1,0 +1,66 @@
+# This repository adheres to the publiccode.yml standard by including this
+# metadata file that makes public software easily discoverable.
+# More info at https://github.com/publiccodeyml/publiccode.yml
+
+publiccodeYmlVersion: "0.5"
+
+name: ROvis.ggplot2
+applicationSuite: ROvis
+url: "https://github.com/rivm-syso/ROvis.ggplot2"
+landingURL: "https://rivm-syso.github.io/ROvis.ggplot2/"
+softwareVersion: "0.1.0"
+
+logo: "man/figures/logo.png"
+
+softwareType: library
+platforms:
+  - R
+
+categories:
+  - it-development
+  - data-visualization
+
+developmentStatus: stable
+
+description:
+  en:
+    shortDescription: >-
+      Rijksoverheid-styled 'ggplot2' charts.
+    longDescription: >
+      ROvis.ggplot2 provides a standardized 'ggplot2' theme and a set of
+      helper functions to uniformly visualise charts in Rijksoverheid
+      (Dutch national government) house style. It takes care of consistent
+      colours, fonts, axis styling and accessible contrast, so developers
+      do not need to re-implement Rijkshuisstijl theming for every
+      'ggplot2' chart. The package is part of the ROvis family and builds
+      on the shared colour palettes provided by ROvis.utils.
+    features:
+      - Rijkshuisstijl 'ggplot2' theme
+      - Consistent axis and tick styling helpers
+      - Removal of unwanted axis gaps
+      - Rijksoverheid colour palettes for scales
+      - Save plots in standardized formats and sizes
+
+legal:
+  license: EUPL-1.2
+  mainCopyrightOwner: Rijksinstituut voor Volksgezondheid en Milieu (RIVM)
+
+organisation:
+  name: Rijksinstituut voor Volksgezondheid en Milieu (RIVM)
+  uri: "https://www.rivm.nl"
+
+intendedAudience:
+  countries:
+    - NL
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
+
+maintenance:
+  type: internal
+  contacts:
+    - name: ROvis team
+      email: spin@rivm.nl
+      affiliation: Rijksinstituut voor Volksgezondheid en Milieu (RIVM)
