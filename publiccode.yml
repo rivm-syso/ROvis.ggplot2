@@ -14,7 +14,7 @@ logo: "man/figures/logo.png"
 
 softwareType: library
 platforms:
-  - web
+  - R
 
 categories:
   - it-development
